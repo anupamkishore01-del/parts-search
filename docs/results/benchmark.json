@@ -1,0 +1,3682 @@
+{
+  "catalogueSize": 12009,
+  "machine": {
+    "platform": "win32",
+    "release": "10.0.26300",
+    "architecture": "x64",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "logicalCpus": 12,
+    "ramBytes": 16870006784,
+    "node": "v24.22.3",
+    "postgres": "17.12",
+    "redis": "7.4.11"
+  },
+  "results": [
+    {
+      "mode": "uncached",
+      "concurrency": 8,
+      "warmupRequests": 32,
+      "primingRequests": 0,
+      "requestCount": 240,
+      "failures": 0,
+      "warmupFailures": 0,
+      "equalToUncached": true,
+      "payloadDigest": "2ee9ee7a4307ebc67a9544d65b7a866e385d95f5f881026a0051e7f02747c9fc",
+      "medianMs": 10.706499999999778,
+      "p95Ms": 26.052599999999984,
+      "counters": {
+        "hit": 0,
+        "miss": 0,
+        "fallback": 0,
+        "disabled": 240,
+        "writeError": 0
+      },
+      "samples": [
+        {
+          "url": "/parts/search?q=SN-01001",
+          "ms": 16.3765999999996,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0100&limit=10&location=robotics&inStock=true",
+          "ms": 18.90560000000005,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001001",
+          "ms": 12.775499999999738,
+          "status": 200
+        },
+        {
+          "url": "/parts/2001",
+          "ms": 9.522200000000339,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01005",
+          "ms": 15.577900000000227,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0101&limit=10&location=robotics&inStock=true",
+          "ms": 16.95550000000003,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001005",
+          "ms": 13.987300000000687,
+          "status": 200
+        },
+        {
+          "url": "/parts/2005/availability",
+          "ms": 21.393700000000536,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01009",
+          "ms": 12.871399999999994,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0102&limit=10&location=robotics&inStock=true",
+          "ms": 12.496100000000297,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001009",
+          "ms": 10.813700000000608,
+          "status": 200
+        },
+        {
+          "url": "/parts/2009",
+          "ms": 7.884599999999409,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01013",
+          "ms": 11.176900000000387,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0103&limit=10&location=robotics&inStock=true",
+          "ms": 12.421299999999974,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001013",
+          "ms": 10.126800000000003,
+          "status": 200
+        },
+        {
+          "url": "/parts/2013/availability",
+          "ms": 4.5003999999999,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01017",
+          "ms": 8.12079999999969,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0104&limit=10&location=robotics&inStock=true",
+          "ms": 6.651100000000042,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001017",
+          "ms": 7.78269999999975,
+          "status": 200
+        },
+        {
+          "url": "/parts/2017",
+          "ms": 3.2471000000005006,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01021",
+          "ms": 7.732700000000477,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0105&limit=10&location=robotics&inStock=true",
+          "ms": 11.602299999999559,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001021",
+          "ms": 11.918699999999262,
+          "status": 200
+        },
+        {
+          "url": "/parts/2021/availability",
+          "ms": 8.76640000000043,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01025",
+          "ms": 9.160299999999552,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0106&limit=10&location=robotics&inStock=true",
+          "ms": 11.70719999999983,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001025",
+          "ms": 9.229299999999967,
+          "status": 200
+        },
+        {
+          "url": "/parts/2025",
+          "ms": 3.694900000000416,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01029",
+          "ms": 8.574400000000423,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0107&limit=10&location=robotics&inStock=true",
+          "ms": 12.007300000000214,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001029",
+          "ms": 9.823099999999613,
+          "status": 200
+        },
+        {
+          "url": "/parts/2029/availability",
+          "ms": 5.630200000000514,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01033",
+          "ms": 8.14470000000074,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0108&limit=10&location=robotics&inStock=true",
+          "ms": 10.597099999999955,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001033",
+          "ms": 10.717799999999443,
+          "status": 200
+        },
+        {
+          "url": "/parts/2033",
+          "ms": 2.831500000000233,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01037",
+          "ms": 9.545100000000275,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0109&limit=10&location=robotics&inStock=true",
+          "ms": 10.490099999999984,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001037",
+          "ms": 9.309900000000198,
+          "status": 200
+        },
+        {
+          "url": "/parts/2037/availability",
+          "ms": 5.117799999999988,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01041",
+          "ms": 9.339100000000144,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0110&limit=10&location=robotics&inStock=true",
+          "ms": 11.671500000000378,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001041",
+          "ms": 10.725599999999758,
+          "status": 200
+        },
+        {
+          "url": "/parts/2041",
+          "ms": 5.057400000000598,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01045",
+          "ms": 11.555699999999888,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0111&limit=10&location=robotics&inStock=true",
+          "ms": 12.174599999999373,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001045",
+          "ms": 12.80869999999959,
+          "status": 200
+        },
+        {
+          "url": "/parts/2045/availability",
+          "ms": 7.866699999999582,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01049",
+          "ms": 12.258600000000115,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0112&limit=10&location=robotics&inStock=true",
+          "ms": 13.992600000000493,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001049",
+          "ms": 12.09479999999985,
+          "status": 200
+        },
+        {
+          "url": "/parts/2049",
+          "ms": 6.4111000000002605,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01053",
+          "ms": 11.319499999999607,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0113&limit=10&location=robotics&inStock=true",
+          "ms": 11.577099999999518,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001053",
+          "ms": 12.864799999999377,
+          "status": 200
+        },
+        {
+          "url": "/parts/2053/availability",
+          "ms": 12.121099999999387,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01057",
+          "ms": 12.234000000000378,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0114&limit=10&location=robotics&inStock=true",
+          "ms": 11.987600000000384,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001057",
+          "ms": 10.769400000000132,
+          "status": 200
+        },
+        {
+          "url": "/parts/2057",
+          "ms": 6.134399999999914,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01061",
+          "ms": 8.993899999999485,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0115&limit=10&location=robotics&inStock=true",
+          "ms": 12.918099999999868,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001061",
+          "ms": 11.355999999999767,
+          "status": 200
+        },
+        {
+          "url": "/parts/2061/availability",
+          "ms": 7.966099999999642,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01065",
+          "ms": 10.470400000000154,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0116&limit=10&location=robotics&inStock=true",
+          "ms": 11.550000000000182,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001065",
+          "ms": 11.524199999999837,
+          "status": 200
+        },
+        {
+          "url": "/parts/2065",
+          "ms": 8.516499999999724,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01069",
+          "ms": 11.15939999999955,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0117&limit=10&location=robotics&inStock=true",
+          "ms": 12.031799999999748,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001069",
+          "ms": 9.985099999999875,
+          "status": 200
+        },
+        {
+          "url": "/parts/2069/availability",
+          "ms": 6.144800000000032,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01073",
+          "ms": 9.6858000000002,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0118&limit=10&location=robotics&inStock=true",
+          "ms": 12.710900000000038,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001073",
+          "ms": 9.884700000000521,
+          "status": 200
+        },
+        {
+          "url": "/parts/2073",
+          "ms": 4.3070000000006985,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01077",
+          "ms": 8.277499999999236,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0119&limit=10&location=robotics&inStock=true",
+          "ms": 11.304900000000089,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001077",
+          "ms": 9.09900000000016,
+          "status": 200
+        },
+        {
+          "url": "/parts/2077/availability",
+          "ms": 5.888899999999921,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01081",
+          "ms": 8.90939999999955,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0120&limit=10&location=robotics&inStock=true",
+          "ms": 12.483400000000074,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001081",
+          "ms": 11.566499999999905,
+          "status": 200
+        },
+        {
+          "url": "/parts/2081",
+          "ms": 6.86869999999999,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01085",
+          "ms": 12.78859999999986,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0121&limit=10&location=robotics&inStock=true",
+          "ms": 13.850300000000061,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001085",
+          "ms": 12.93499999999949,
+          "status": 200
+        },
+        {
+          "url": "/parts/2085/availability",
+          "ms": 8.225800000000163,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01089",
+          "ms": 12.119400000000496,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0122&limit=10&location=robotics&inStock=true",
+          "ms": 12.635599999999613,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001089",
+          "ms": 9.367699999999786,
+          "status": 200
+        },
+        {
+          "url": "/parts/2089",
+          "ms": 6.104900000000271,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01093",
+          "ms": 9.72479999999996,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0123&limit=10&location=robotics&inStock=true",
+          "ms": 10.822299999999814,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001093",
+          "ms": 10.879500000000007,
+          "status": 200
+        },
+        {
+          "url": "/parts/2093/availability",
+          "ms": 5.10819999999967,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01097",
+          "ms": 10.72229999999945,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0124&limit=10&location=robotics&inStock=true",
+          "ms": 11.179600000000391,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001097",
+          "ms": 12.671800000000076,
+          "status": 200
+        },
+        {
+          "url": "/parts/2097",
+          "ms": 5.4891999999999825,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01101",
+          "ms": 10.725000000000364,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0125&limit=10&location=robotics&inStock=true",
+          "ms": 8.664499999999862,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001101",
+          "ms": 8.926400000000285,
+          "status": 200
+        },
+        {
+          "url": "/parts/2101/availability",
+          "ms": 4.741699999999582,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01105",
+          "ms": 8.259900000000016,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0126&limit=10&location=robotics&inStock=true",
+          "ms": 11.526299999999537,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001105",
+          "ms": 9.422300000000178,
+          "status": 200
+        },
+        {
+          "url": "/parts/2105",
+          "ms": 5.759399999999914,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01109",
+          "ms": 10.695200000000114,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0127&limit=10&location=robotics&inStock=true",
+          "ms": 11.53899999999976,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001109",
+          "ms": 10.13379999999961,
+          "status": 200
+        },
+        {
+          "url": "/parts/2109/availability",
+          "ms": 6.230899999999565,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01113",
+          "ms": 11.753200000000106,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0128&limit=10&location=robotics&inStock=true",
+          "ms": 12.532000000000153,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001113",
+          "ms": 11.231700000000274,
+          "status": 200
+        },
+        {
+          "url": "/parts/2113",
+          "ms": 5.923999999999978,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01117",
+          "ms": 11.454899999999725,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0129&limit=10&location=robotics&inStock=true",
+          "ms": 11.253500000000713,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001117",
+          "ms": 11.80450000000019,
+          "status": 200
+        },
+        {
+          "url": "/parts/2117/availability",
+          "ms": 7.426400000000285,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01121",
+          "ms": 10.308399999999892,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0130&limit=10&location=robotics&inStock=true",
+          "ms": 9.373500000000604,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001121",
+          "ms": 8.99369999999999,
+          "status": 200
+        },
+        {
+          "url": "/parts/2121",
+          "ms": 5.411499999999251,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01125",
+          "ms": 7.251400000000103,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0131&limit=10&location=robotics&inStock=true",
+          "ms": 9.716699999999946,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001125",
+          "ms": 9.558800000000701,
+          "status": 200
+        },
+        {
+          "url": "/parts/2125/availability",
+          "ms": 4.7849999999998545,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01129",
+          "ms": 7.47440000000006,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0132&limit=10&location=robotics&inStock=true",
+          "ms": 9.05659999999989,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001129",
+          "ms": 7.106200000000172,
+          "status": 200
+        },
+        {
+          "url": "/parts/2129",
+          "ms": 4.089599999999336,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01133",
+          "ms": 7.476800000000367,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0133&limit=10&location=robotics&inStock=true",
+          "ms": 8.431899999999587,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001133",
+          "ms": 7.763899999999921,
+          "status": 200
+        },
+        {
+          "url": "/parts/2133/availability",
+          "ms": 4.91359999999986,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01137",
+          "ms": 8.604299999999967,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0134&limit=10&location=robotics&inStock=true",
+          "ms": 9.071500000000015,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001137",
+          "ms": 10.299599999999373,
+          "status": 200
+        },
+        {
+          "url": "/parts/2137",
+          "ms": 4.815000000000509,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01141",
+          "ms": 11.65179999999964,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0135&limit=10&location=robotics&inStock=true",
+          "ms": 13.706500000000233,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001141",
+          "ms": 11.708099999999831,
+          "status": 200
+        },
+        {
+          "url": "/parts/2141/availability",
+          "ms": 5.160700000000361,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01145",
+          "ms": 11.421900000000278,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0136&limit=10&location=robotics&inStock=true",
+          "ms": 11.972200000000157,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001145",
+          "ms": 9.62920000000031,
+          "status": 200
+        },
+        {
+          "url": "/parts/2145",
+          "ms": 8.687199999999393,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01149",
+          "ms": 11.012899999999718,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0137&limit=10&location=robotics&inStock=true",
+          "ms": 11.091199999999844,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001149",
+          "ms": 9.596400000000358,
+          "status": 200
+        },
+        {
+          "url": "/parts/2149/availability",
+          "ms": 7.00630000000001,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01153",
+          "ms": 9.996900000000096,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0138&limit=10&location=robotics&inStock=true",
+          "ms": 10.593799999999646,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001153",
+          "ms": 8.178499999999985,
+          "status": 200
+        },
+        {
+          "url": "/parts/2153",
+          "ms": 3.6796999999996842,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01157",
+          "ms": 10.08509999999933,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0139&limit=10&location=robotics&inStock=true",
+          "ms": 13.623900000000503,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001157",
+          "ms": 11.076699999999619,
+          "status": 200
+        },
+        {
+          "url": "/parts/2157/availability",
+          "ms": 7.872099999999591,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01161",
+          "ms": 12.259100000000217,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0140&limit=10&location=robotics&inStock=true",
+          "ms": 14.48660000000018,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001161",
+          "ms": 14.765200000000732,
+          "status": 200
+        },
+        {
+          "url": "/parts/2161",
+          "ms": 11.894400000000132,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01165",
+          "ms": 19.613899999999376,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0141&limit=10&location=robotics&inStock=true",
+          "ms": 23.272299999999632,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001165",
+          "ms": 25.99200000000019,
+          "status": 200
+        },
+        {
+          "url": "/parts/2165/availability",
+          "ms": 17.654499999999643,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01169",
+          "ms": 24.84599999999955,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0142&limit=10&location=robotics&inStock=true",
+          "ms": 33.611799999999675,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001169",
+          "ms": 23.96389999999974,
+          "status": 200
+        },
+        {
+          "url": "/parts/2169",
+          "ms": 17.14680000000044,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01173",
+          "ms": 25.495600000000195,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0143&limit=10&location=robotics&inStock=true",
+          "ms": 36.30269999999928,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001173",
+          "ms": 29.577000000000226,
+          "status": 200
+        },
+        {
+          "url": "/parts/2173/availability",
+          "ms": 54.35780000000068,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01177",
+          "ms": 44.71269999999913,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0144&limit=10&location=robotics&inStock=true",
+          "ms": 37.8788999999997,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001177",
+          "ms": 44.071100000000115,
+          "status": 200
+        },
+        {
+          "url": "/parts/2177",
+          "ms": 36.91020000000026,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01181",
+          "ms": 40.73360000000048,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0145&limit=10&location=robotics&inStock=true",
+          "ms": 34.061499999999796,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001181",
+          "ms": 33.47389999999996,
+          "status": 200
+        },
+        {
+          "url": "/parts/2181/availability",
+          "ms": 29.411399999999958,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01185",
+          "ms": 25.950199999999313,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0146&limit=10&location=robotics&inStock=true",
+          "ms": 23.534200000000055,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001185",
+          "ms": 24.975899999999456,
+          "status": 200
+        },
+        {
+          "url": "/parts/2185",
+          "ms": 20.30079999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01189",
+          "ms": 23.572900000000118,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0147&limit=10&location=robotics&inStock=true",
+          "ms": 26.052599999999984,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001189",
+          "ms": 20.0003999999999,
+          "status": 200
+        },
+        {
+          "url": "/parts/2189/availability",
+          "ms": 18.256599999999708,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01193",
+          "ms": 19.1234000000004,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0148&limit=10&location=robotics&inStock=true",
+          "ms": 17.209499999999935,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001193",
+          "ms": 17.124499999999898,
+          "status": 200
+        },
+        {
+          "url": "/parts/2193",
+          "ms": 13.041700000000674,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01197",
+          "ms": 14.655999999999949,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0149&limit=10&location=robotics&inStock=true",
+          "ms": 14.923300000000381,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001197",
+          "ms": 11.52679999999964,
+          "status": 200
+        },
+        {
+          "url": "/parts/2197/availability",
+          "ms": 7.204299999999421,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01201",
+          "ms": 8.119800000000396,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0150&limit=10&location=robotics&inStock=true",
+          "ms": 13.500199999999495,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001201",
+          "ms": 9.41359999999986,
+          "status": 200
+        },
+        {
+          "url": "/parts/2201",
+          "ms": 3.6685000000006767,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01205",
+          "ms": 8.221099999999751,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0151&limit=10&location=robotics&inStock=true",
+          "ms": 9.491899999999987,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001205",
+          "ms": 6.645799999999326,
+          "status": 200
+        },
+        {
+          "url": "/parts/2205/availability",
+          "ms": 3.884999999999309,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01209",
+          "ms": 9.271200000000135,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0152&limit=10&location=robotics&inStock=true",
+          "ms": 12.377199999999903,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001209",
+          "ms": 10.681399999999485,
+          "status": 200
+        },
+        {
+          "url": "/parts/2209",
+          "ms": 7.904899999999543,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01213",
+          "ms": 10.53309999999965,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0153&limit=10&location=robotics&inStock=true",
+          "ms": 12.000199999999495,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001213",
+          "ms": 12.49409999999989,
+          "status": 200
+        },
+        {
+          "url": "/parts/2213/availability",
+          "ms": 7.511199999999917,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01217",
+          "ms": 11.452900000000227,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0154&limit=10&location=robotics&inStock=true",
+          "ms": 11.753299999999399,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001217",
+          "ms": 12.048999999999978,
+          "status": 200
+        },
+        {
+          "url": "/parts/2217",
+          "ms": 5.849600000000464,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01221",
+          "ms": 11.391099999999824,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0155&limit=10&location=robotics&inStock=true",
+          "ms": 11.26640000000043,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001221",
+          "ms": 10.53939999999966,
+          "status": 200
+        },
+        {
+          "url": "/parts/2221/availability",
+          "ms": 5.33429999999953,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01225",
+          "ms": 7.901199999999335,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0156&limit=10&location=robotics&inStock=true",
+          "ms": 9.538899999999558,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001225",
+          "ms": 9.469699999999648,
+          "status": 200
+        },
+        {
+          "url": "/parts/2225",
+          "ms": 4.684200000000601,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01229",
+          "ms": 9.041300000000774,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0157&limit=10&location=robotics&inStock=true",
+          "ms": 11.270900000000438,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001229",
+          "ms": 9.381400000000212,
+          "status": 200
+        },
+        {
+          "url": "/parts/2229/availability",
+          "ms": 5.616699999999582,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01233",
+          "ms": 8.502800000000207,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0158&limit=10&location=robotics&inStock=true",
+          "ms": 8.269000000000233,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001233",
+          "ms": 8.051400000000285,
+          "status": 200
+        },
+        {
+          "url": "/parts/2233",
+          "ms": 3.107199999999466,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01237",
+          "ms": 9.153800000000047,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0159&limit=10&location=robotics&inStock=true",
+          "ms": 9.939899999999398,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001237",
+          "ms": 10.786999999999352,
+          "status": 200
+        },
+        {
+          "url": "/parts/2237/availability",
+          "ms": 3.862600000000384,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "mode": "cold",
+      "concurrency": 8,
+      "warmupRequests": 32,
+      "primingRequests": 0,
+      "requestCount": 240,
+      "failures": 0,
+      "warmupFailures": 0,
+      "equalToUncached": true,
+      "payloadDigest": "2ee9ee7a4307ebc67a9544d65b7a866e385d95f5f881026a0051e7f02747c9fc",
+      "medianMs": 31.729350000000068,
+      "p95Ms": 56.88520000000062,
+      "counters": {
+        "hit": 0,
+        "miss": 240,
+        "fallback": 0,
+        "disabled": 0,
+        "writeError": 0
+      },
+      "samples": [
+        {
+          "url": "/parts/search?q=SN-01001",
+          "ms": 14.357699999999568,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0100&limit=10&location=robotics&inStock=true",
+          "ms": 14.868899999999485,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001001",
+          "ms": 13.16319999999996,
+          "status": 200
+        },
+        {
+          "url": "/parts/2001",
+          "ms": 9.42489999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01005",
+          "ms": 13.147100000000137,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0101&limit=10&location=robotics&inStock=true",
+          "ms": 14.304900000000089,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001005",
+          "ms": 18.479099999999562,
+          "status": 200
+        },
+        {
+          "url": "/parts/2005/availability",
+          "ms": 11.409099999999853,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01009",
+          "ms": 13.480499999999665,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0102&limit=10&location=robotics&inStock=true",
+          "ms": 18.72980000000007,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001009",
+          "ms": 15.252700000000004,
+          "status": 200
+        },
+        {
+          "url": "/parts/2009",
+          "ms": 9.759000000000015,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01013",
+          "ms": 13.363599999999678,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0103&limit=10&location=robotics&inStock=true",
+          "ms": 16.801499999999578,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001013",
+          "ms": 13.913400000000365,
+          "status": 200
+        },
+        {
+          "url": "/parts/2013/availability",
+          "ms": 7.1927999999998065,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01017",
+          "ms": 10.383499999999913,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0104&limit=10&location=robotics&inStock=true",
+          "ms": 13.568199999999706,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001017",
+          "ms": 14.4395999999997,
+          "status": 200
+        },
+        {
+          "url": "/parts/2017",
+          "ms": 7.350899999999456,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01021",
+          "ms": 13.313499999999294,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0105&limit=10&location=robotics&inStock=true",
+          "ms": 15.004400000000714,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001021",
+          "ms": 13.639200000000528,
+          "status": 200
+        },
+        {
+          "url": "/parts/2021/availability",
+          "ms": 6.3903999999993175,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01025",
+          "ms": 11.110899999999674,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0106&limit=10&location=robotics&inStock=true",
+          "ms": 12.708999999999833,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001025",
+          "ms": 12.17910000000029,
+          "status": 200
+        },
+        {
+          "url": "/parts/2025",
+          "ms": 8.464599999999336,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01029",
+          "ms": 11.258300000000418,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0107&limit=10&location=robotics&inStock=true",
+          "ms": 13.130299999999806,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001029",
+          "ms": 12.574400000000423,
+          "status": 200
+        },
+        {
+          "url": "/parts/2029/availability",
+          "ms": 7.575200000000223,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01033",
+          "ms": 11.937699999999495,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0108&limit=10&location=robotics&inStock=true",
+          "ms": 14.683799999999792,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001033",
+          "ms": 11.375900000000001,
+          "status": 200
+        },
+        {
+          "url": "/parts/2033",
+          "ms": 9.365799999999581,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01037",
+          "ms": 11.421000000000276,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0109&limit=10&location=robotics&inStock=true",
+          "ms": 14.34060000000045,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001037",
+          "ms": 14.001199999999699,
+          "status": 200
+        },
+        {
+          "url": "/parts/2037/availability",
+          "ms": 6.527799999999843,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01041",
+          "ms": 15.051800000000185,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0110&limit=10&location=robotics&inStock=true",
+          "ms": 13.381499999999505,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001041",
+          "ms": 13.520599999999831,
+          "status": 200
+        },
+        {
+          "url": "/parts/2041",
+          "ms": 6.833800000000338,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01045",
+          "ms": 13.053599999999278,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0111&limit=10&location=robotics&inStock=true",
+          "ms": 14.561399999999594,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001045",
+          "ms": 14.126900000000205,
+          "status": 200
+        },
+        {
+          "url": "/parts/2045/availability",
+          "ms": 8.395700000000033,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01049",
+          "ms": 12.140400000000227,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0112&limit=10&location=robotics&inStock=true",
+          "ms": 14.182399999999689,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001049",
+          "ms": 11.870100000000093,
+          "status": 200
+        },
+        {
+          "url": "/parts/2049",
+          "ms": 5.4997999999995955,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01053",
+          "ms": 13.825299999999515,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0113&limit=10&location=robotics&inStock=true",
+          "ms": 15.267699999999422,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001053",
+          "ms": 15.139100000000326,
+          "status": 200
+        },
+        {
+          "url": "/parts/2053/availability",
+          "ms": 11.595999999999549,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01057",
+          "ms": 16.393599999999424,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0114&limit=10&location=robotics&inStock=true",
+          "ms": 15.280799999999545,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001057",
+          "ms": 19.985999999999876,
+          "status": 200
+        },
+        {
+          "url": "/parts/2057",
+          "ms": 6.47859999999946,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01061",
+          "ms": 14.919199999999364,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0115&limit=10&location=robotics&inStock=true",
+          "ms": 18.336100000000442,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001061",
+          "ms": 14.966899999999441,
+          "status": 200
+        },
+        {
+          "url": "/parts/2061/availability",
+          "ms": 12.557700000000295,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01065",
+          "ms": 13.552200000000084,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0116&limit=10&location=robotics&inStock=true",
+          "ms": 20.851800000000367,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001065",
+          "ms": 18.349299999999857,
+          "status": 200
+        },
+        {
+          "url": "/parts/2065",
+          "ms": 7.998700000000099,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01069",
+          "ms": 12.953700000000026,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0117&limit=10&location=robotics&inStock=true",
+          "ms": 16.161699999999655,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001069",
+          "ms": 12.66070000000036,
+          "status": 200
+        },
+        {
+          "url": "/parts/2069/availability",
+          "ms": 6.212999999999738,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01073",
+          "ms": 11.420600000000377,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0118&limit=10&location=robotics&inStock=true",
+          "ms": 11.070200000000114,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001073",
+          "ms": 14.160500000000866,
+          "status": 200
+        },
+        {
+          "url": "/parts/2073",
+          "ms": 7.709200000000237,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01077",
+          "ms": 11.713399999999638,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0119&limit=10&location=robotics&inStock=true",
+          "ms": 12.100400000000263,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001077",
+          "ms": 15.350000000000364,
+          "status": 200
+        },
+        {
+          "url": "/parts/2077/availability",
+          "ms": 8.189699999999903,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01081",
+          "ms": 13.35359999999946,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0120&limit=10&location=robotics&inStock=true",
+          "ms": 17.447299999999814,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001081",
+          "ms": 15.420600000000377,
+          "status": 200
+        },
+        {
+          "url": "/parts/2081",
+          "ms": 7.64429999999993,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01085",
+          "ms": 14.828899999999521,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0121&limit=10&location=robotics&inStock=true",
+          "ms": 25.220399999999245,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001085",
+          "ms": 31.208400000000438,
+          "status": 200
+        },
+        {
+          "url": "/parts/2085/availability",
+          "ms": 34.3134,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01089",
+          "ms": 34.34259999999995,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0122&limit=10&location=robotics&inStock=true",
+          "ms": 34.33140000000003,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001089",
+          "ms": 41.4391999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/2089",
+          "ms": 39.33110000000033,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01093",
+          "ms": 46.430599999999686,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0123&limit=10&location=robotics&inStock=true",
+          "ms": 34.84730000000036,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001093",
+          "ms": 37.59659999999985,
+          "status": 200
+        },
+        {
+          "url": "/parts/2093/availability",
+          "ms": 29.949899999999616,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01097",
+          "ms": 40.77479999999923,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0124&limit=10&location=robotics&inStock=true",
+          "ms": 40.84299999999985,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001097",
+          "ms": 36.52570000000014,
+          "status": 200
+        },
+        {
+          "url": "/parts/2097",
+          "ms": 23.012400000000525,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01101",
+          "ms": 31.973699999999553,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0125&limit=10&location=robotics&inStock=true",
+          "ms": 36.5019999999995,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001101",
+          "ms": 38.44509999999991,
+          "status": 200
+        },
+        {
+          "url": "/parts/2101/availability",
+          "ms": 26.978500000000167,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01105",
+          "ms": 32.93319999999949,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0126&limit=10&location=robotics&inStock=true",
+          "ms": 33.08320000000003,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001105",
+          "ms": 27.55029999999988,
+          "status": 200
+        },
+        {
+          "url": "/parts/2105",
+          "ms": 19.42700000000059,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01109",
+          "ms": 31.40429999999924,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0127&limit=10&location=robotics&inStock=true",
+          "ms": 38.19810000000052,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001109",
+          "ms": 44.086999999999534,
+          "status": 200
+        },
+        {
+          "url": "/parts/2109/availability",
+          "ms": 34.48559999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01113",
+          "ms": 47.87740000000031,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0128&limit=10&location=robotics&inStock=true",
+          "ms": 48.94930000000022,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001113",
+          "ms": 39.96129999999994,
+          "status": 200
+        },
+        {
+          "url": "/parts/2113",
+          "ms": 34.42439999999988,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01117",
+          "ms": 46.2475000000004,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0129&limit=10&location=robotics&inStock=true",
+          "ms": 48.16700000000037,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001117",
+          "ms": 43.72190000000046,
+          "status": 200
+        },
+        {
+          "url": "/parts/2117/availability",
+          "ms": 35.01459999999952,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01121",
+          "ms": 41.195700000000215,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0130&limit=10&location=robotics&inStock=true",
+          "ms": 41.09050000000025,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001121",
+          "ms": 39.335399999999936,
+          "status": 200
+        },
+        {
+          "url": "/parts/2121",
+          "ms": 26.048900000000685,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01125",
+          "ms": 35.744800000000396,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0131&limit=10&location=robotics&inStock=true",
+          "ms": 34.43149999999969,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001125",
+          "ms": 33.60179999999946,
+          "status": 200
+        },
+        {
+          "url": "/parts/2125/availability",
+          "ms": 27.40059999999994,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01129",
+          "ms": 32.09569999999985,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0132&limit=10&location=robotics&inStock=true",
+          "ms": 33.4368000000004,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001129",
+          "ms": 34.85180000000037,
+          "status": 200
+        },
+        {
+          "url": "/parts/2129",
+          "ms": 20.71009999999933,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01133",
+          "ms": 36.085399999999936,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0133&limit=10&location=robotics&inStock=true",
+          "ms": 34.15569999999934,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001133",
+          "ms": 34.16139999999996,
+          "status": 200
+        },
+        {
+          "url": "/parts/2133/availability",
+          "ms": 24.61580000000049,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01137",
+          "ms": 28.075600000000122,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0134&limit=10&location=robotics&inStock=true",
+          "ms": 28.04780000000028,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001137",
+          "ms": 32.59900000000016,
+          "status": 200
+        },
+        {
+          "url": "/parts/2137",
+          "ms": 17.585400000000845,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01141",
+          "ms": 36.404099999999744,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0135&limit=10&location=robotics&inStock=true",
+          "ms": 60.17309999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001141",
+          "ms": 54.26929999999993,
+          "status": 200
+        },
+        {
+          "url": "/parts/2141/availability",
+          "ms": 30.73859999999968,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01145",
+          "ms": 51.388200000000325,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0136&limit=10&location=robotics&inStock=true",
+          "ms": 57.082400000000234,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001145",
+          "ms": 57.13659999999982,
+          "status": 200
+        },
+        {
+          "url": "/parts/2145",
+          "ms": 36.209499999999935,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01149",
+          "ms": 84.49659999999949,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0137&limit=10&location=robotics&inStock=true",
+          "ms": 78.16269999999986,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001149",
+          "ms": 68.41679999999997,
+          "status": 200
+        },
+        {
+          "url": "/parts/2149/availability",
+          "ms": 47.64509999999973,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01153",
+          "ms": 63.77840000000015,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0138&limit=10&location=robotics&inStock=true",
+          "ms": 58.04700000000048,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001153",
+          "ms": 51.78989999999976,
+          "status": 200
+        },
+        {
+          "url": "/parts/2153",
+          "ms": 24.54740000000038,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01157",
+          "ms": 48.73669999999947,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0139&limit=10&location=robotics&inStock=true",
+          "ms": 39.73570000000018,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001157",
+          "ms": 35.49290000000019,
+          "status": 200
+        },
+        {
+          "url": "/parts/2157/availability",
+          "ms": 35.323600000000624,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01161",
+          "ms": 29.22859999999946,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0140&limit=10&location=robotics&inStock=true",
+          "ms": 29.223899999999958,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001161",
+          "ms": 36.583300000000236,
+          "status": 200
+        },
+        {
+          "url": "/parts/2161",
+          "ms": 23.40480000000025,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01165",
+          "ms": 58.246799999999894,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0141&limit=10&location=robotics&inStock=true",
+          "ms": 50.1841000000004,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001165",
+          "ms": 50.10829999999987,
+          "status": 200
+        },
+        {
+          "url": "/parts/2165/availability",
+          "ms": 31.616899999999987,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01169",
+          "ms": 49.80709999999999,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0142&limit=10&location=robotics&inStock=true",
+          "ms": 60.822400000000016,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001169",
+          "ms": 52.51009999999951,
+          "status": 200
+        },
+        {
+          "url": "/parts/2169",
+          "ms": 16.14940000000024,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01173",
+          "ms": 62.623500000000604,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0143&limit=10&location=robotics&inStock=true",
+          "ms": 54.63720000000012,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001173",
+          "ms": 51.08059999999932,
+          "status": 200
+        },
+        {
+          "url": "/parts/2173/availability",
+          "ms": 41.741799999999785,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01177",
+          "ms": 50.975000000000364,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0144&limit=10&location=robotics&inStock=true",
+          "ms": 45.58560000000034,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001177",
+          "ms": 42.87970000000041,
+          "status": 200
+        },
+        {
+          "url": "/parts/2177",
+          "ms": 45.404999999999745,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01181",
+          "ms": 47.06829999999991,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0145&limit=10&location=robotics&inStock=true",
+          "ms": 56.88520000000062,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001181",
+          "ms": 47.05459999999948,
+          "status": 200
+        },
+        {
+          "url": "/parts/2181/availability",
+          "ms": 37.8737000000001,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01185",
+          "ms": 50.88979999999992,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0146&limit=10&location=robotics&inStock=true",
+          "ms": 50.94419999999991,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001185",
+          "ms": 57.654599999999846,
+          "status": 200
+        },
+        {
+          "url": "/parts/2185",
+          "ms": 31.395400000000336,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01189",
+          "ms": 48.567299999999705,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0147&limit=10&location=robotics&inStock=true",
+          "ms": 48.48369999999977,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001189",
+          "ms": 48.52890000000025,
+          "status": 200
+        },
+        {
+          "url": "/parts/2189/availability",
+          "ms": 33.88619999999992,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01193",
+          "ms": 46.11039999999957,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0148&limit=10&location=robotics&inStock=true",
+          "ms": 42.80289999999968,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001193",
+          "ms": 42.83649999999943,
+          "status": 200
+        },
+        {
+          "url": "/parts/2193",
+          "ms": 28.72229999999945,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01197",
+          "ms": 38.13760000000002,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0149&limit=10&location=robotics&inStock=true",
+          "ms": 39.15729999999985,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001197",
+          "ms": 39.17559999999958,
+          "status": 200
+        },
+        {
+          "url": "/parts/2197/availability",
+          "ms": 25.02599999999984,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01201",
+          "ms": 39.15970000000016,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0150&limit=10&location=robotics&inStock=true",
+          "ms": 31.84180000000015,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001201",
+          "ms": 41.911699999999655,
+          "status": 200
+        },
+        {
+          "url": "/parts/2201",
+          "ms": 20.451900000000023,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01205",
+          "ms": 43.476700000000164,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0151&limit=10&location=robotics&inStock=true",
+          "ms": 40.520400000000336,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001205",
+          "ms": 40.60289999999986,
+          "status": 200
+        },
+        {
+          "url": "/parts/2205/availability",
+          "ms": 47.5608000000002,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01209",
+          "ms": 44.04870000000028,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0152&limit=10&location=robotics&inStock=true",
+          "ms": 46.04989999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001209",
+          "ms": 46.02880000000005,
+          "status": 200
+        },
+        {
+          "url": "/parts/2209",
+          "ms": 37.35120000000006,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01213",
+          "ms": 40.25700000000052,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0153&limit=10&location=robotics&inStock=true",
+          "ms": 43.73649999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001213",
+          "ms": 40.26260000000002,
+          "status": 200
+        },
+        {
+          "url": "/parts/2213/availability",
+          "ms": 18.20940000000064,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01217",
+          "ms": 27.066600000000108,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0154&limit=10&location=robotics&inStock=true",
+          "ms": 30.893599999999424,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001217",
+          "ms": 25.586200000000645,
+          "status": 200
+        },
+        {
+          "url": "/parts/2217",
+          "ms": 14.672100000000682,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01221",
+          "ms": 40.365600000000086,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0155&limit=10&location=robotics&inStock=true",
+          "ms": 35.54730000000018,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001221",
+          "ms": 40.95400000000063,
+          "status": 200
+        },
+        {
+          "url": "/parts/2221/availability",
+          "ms": 35.671299999999974,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01225",
+          "ms": 48.05549999999948,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0156&limit=10&location=robotics&inStock=true",
+          "ms": 48.04569999999967,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001225",
+          "ms": 48.00640000000021,
+          "status": 200
+        },
+        {
+          "url": "/parts/2225",
+          "ms": 25.64140000000043,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01229",
+          "ms": 41.64890000000014,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0157&limit=10&location=robotics&inStock=true",
+          "ms": 48.3768,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001229",
+          "ms": 50.88810000000012,
+          "status": 200
+        },
+        {
+          "url": "/parts/2229/availability",
+          "ms": 34.160400000000664,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01233",
+          "ms": 43.00290000000041,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0158&limit=10&location=robotics&inStock=true",
+          "ms": 32.38209999999981,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001233",
+          "ms": 37.22810000000027,
+          "status": 200
+        },
+        {
+          "url": "/parts/2233",
+          "ms": 26.235099999999875,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01237",
+          "ms": 32.077400000000125,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0159&limit=10&location=robotics&inStock=true",
+          "ms": 32.04989999999998,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001237",
+          "ms": 29.210699999999633,
+          "status": 200
+        },
+        {
+          "url": "/parts/2237/availability",
+          "ms": 20.18870000000061,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "mode": "warm",
+      "concurrency": 8,
+      "warmupRequests": 32,
+      "primingRequests": 240,
+      "requestCount": 240,
+      "failures": 0,
+      "warmupFailures": 0,
+      "equalToUncached": true,
+      "payloadDigest": "2ee9ee7a4307ebc67a9544d65b7a866e385d95f5f881026a0051e7f02747c9fc",
+      "medianMs": 4.23949999999968,
+      "p95Ms": 6.164600000000064,
+      "counters": {
+        "hit": 240,
+        "miss": 0,
+        "fallback": 0,
+        "disabled": 0,
+        "writeError": 0
+      },
+      "samples": [
+        {
+          "url": "/parts/search?q=SN-01001",
+          "ms": 3.645999999999731,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0100&limit=10&location=robotics&inStock=true",
+          "ms": 3.6460000000006403,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001001",
+          "ms": 3.646700000000237,
+          "status": 200
+        },
+        {
+          "url": "/parts/2001",
+          "ms": 3.649899999999434,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01005",
+          "ms": 3.649999999999636,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0101&limit=10&location=robotics&inStock=true",
+          "ms": 3.6413999999995212,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001005",
+          "ms": 3.647399999999834,
+          "status": 200
+        },
+        {
+          "url": "/parts/2005/availability",
+          "ms": 4.826600000000326,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01009",
+          "ms": 3.1538000000000466,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0102&limit=10&location=robotics&inStock=true",
+          "ms": 3.157799999999952,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001009",
+          "ms": 3.157799999999952,
+          "status": 200
+        },
+        {
+          "url": "/parts/2009",
+          "ms": 4.453300000000127,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01013",
+          "ms": 3.154899999999543,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0103&limit=10&location=robotics&inStock=true",
+          "ms": 3.1550999999999476,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001013",
+          "ms": 3.155499999999847,
+          "status": 200
+        },
+        {
+          "url": "/parts/2013/availability",
+          "ms": 3.2694000000001324,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01017",
+          "ms": 3.028900000000249,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0104&limit=10&location=robotics&inStock=true",
+          "ms": 2.9984999999996944,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001017",
+          "ms": 3.011099999999715,
+          "status": 200
+        },
+        {
+          "url": "/parts/2017",
+          "ms": 3.0200999999997293,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01021",
+          "ms": 3.014100000000326,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0105&limit=10&location=robotics&inStock=true",
+          "ms": 3.01720000000023,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001021",
+          "ms": 4.6073999999998705,
+          "status": 200
+        },
+        {
+          "url": "/parts/2021/availability",
+          "ms": 4.623999999999796,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01025",
+          "ms": 6.000799999999799,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0106&limit=10&location=robotics&inStock=true",
+          "ms": 5.947200000000521,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001025",
+          "ms": 5.9891999999999825,
+          "status": 200
+        },
+        {
+          "url": "/parts/2025",
+          "ms": 5.994799999999486,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01029",
+          "ms": 5.996900000000096,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0107&limit=10&location=robotics&inStock=true",
+          "ms": 5.9843999999993684,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001029",
+          "ms": 4.84940000000006,
+          "status": 200
+        },
+        {
+          "url": "/parts/2029/availability",
+          "ms": 4.841600000000653,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01033",
+          "ms": 3.7075000000004366,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0108&limit=10&location=robotics&inStock=true",
+          "ms": 3.689100000000508,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001033",
+          "ms": 3.686200000000099,
+          "status": 200
+        },
+        {
+          "url": "/parts/2033",
+          "ms": 3.688600000000406,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01037",
+          "ms": 3.6799000000000888,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0109&limit=10&location=robotics&inStock=true",
+          "ms": 5.280800000000454,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001037",
+          "ms": 3.551400000000285,
+          "status": 200
+        },
+        {
+          "url": "/parts/2037/availability",
+          "ms": 3.54700000000048,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01041",
+          "ms": 4.2455999999992855,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0110&limit=10&location=robotics&inStock=true",
+          "ms": 4.189099999999598,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001041",
+          "ms": 4.219700000000557,
+          "status": 200
+        },
+        {
+          "url": "/parts/2041",
+          "ms": 4.256099999999606,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01045",
+          "ms": 4.242000000000189,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0111&limit=10&location=robotics&inStock=true",
+          "ms": 5.20259999999962,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001045",
+          "ms": 5.175799999999981,
+          "status": 200
+        },
+        {
+          "url": "/parts/2045/availability",
+          "ms": 5.191199999999299,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01049",
+          "ms": 6.095299999999952,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0112&limit=10&location=robotics&inStock=true",
+          "ms": 6.082300000000032,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001049",
+          "ms": 6.07930000000033,
+          "status": 200
+        },
+        {
+          "url": "/parts/2049",
+          "ms": 6.056900000000496,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01053",
+          "ms": 6.056000000000495,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0113&limit=10&location=robotics&inStock=true",
+          "ms": 3.5158000000001266,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001053",
+          "ms": 3.507900000000518,
+          "status": 200
+        },
+        {
+          "url": "/parts/2053/availability",
+          "ms": 4.793500000000677,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01057",
+          "ms": 3.4538000000002285,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0114&limit=10&location=robotics&inStock=true",
+          "ms": 3.420600000000377,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001057",
+          "ms": 3.4465000000000146,
+          "status": 200
+        },
+        {
+          "url": "/parts/2057",
+          "ms": 3.4459999999999127,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01061",
+          "ms": 3.4340000000001965,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0115&limit=10&location=robotics&inStock=true",
+          "ms": 5.073999999999614,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001061",
+          "ms": 3.4379999999991924,
+          "status": 200
+        },
+        {
+          "url": "/parts/2061/availability",
+          "ms": 3.79529999999977,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01065",
+          "ms": 3.7379000000000815,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0116&limit=10&location=robotics&inStock=true",
+          "ms": 3.701100000000224,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001065",
+          "ms": 3.718499999999949,
+          "status": 200
+        },
+        {
+          "url": "/parts/2065",
+          "ms": 3.720100000000457,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01069",
+          "ms": 3.7150000000001455,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0117&limit=10&location=robotics&inStock=true",
+          "ms": 3.709799999999632,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001069",
+          "ms": 4.707699999999932,
+          "status": 200
+        },
+        {
+          "url": "/parts/2069/availability",
+          "ms": 4.680500000000393,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01073",
+          "ms": 5.242900000000191,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0118&limit=10&location=robotics&inStock=true",
+          "ms": 5.241300000000592,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001073",
+          "ms": 5.241899999999987,
+          "status": 200
+        },
+        {
+          "url": "/parts/2073",
+          "ms": 5.242000000000189,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01077",
+          "ms": 5.242700000000696,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0119&limit=10&location=robotics&inStock=true",
+          "ms": 5.242500000000291,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001077",
+          "ms": 4.420799999999872,
+          "status": 200
+        },
+        {
+          "url": "/parts/2077/availability",
+          "ms": 4.418800000000374,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01081",
+          "ms": 3.2445999999999913,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0120&limit=10&location=robotics&inStock=true",
+          "ms": 3.2403000000003885,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001081",
+          "ms": 3.2361999999993714,
+          "status": 200
+        },
+        {
+          "url": "/parts/2081",
+          "ms": 3.237699999999677,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01085",
+          "ms": 3.2384000000001834,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0121&limit=10&location=robotics&inStock=true",
+          "ms": 3.2355999999999767,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001085",
+          "ms": 2.772800000000643,
+          "status": 200
+        },
+        {
+          "url": "/parts/2085/availability",
+          "ms": 2.75420000000031,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01089",
+          "ms": 4.195700000000215,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0122&limit=10&location=robotics&inStock=true",
+          "ms": 4.229699999999866,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001089",
+          "ms": 4.22440000000006,
+          "status": 200
+        },
+        {
+          "url": "/parts/2089",
+          "ms": 4.232500000000073,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01093",
+          "ms": 4.2369999999991705,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0123&limit=10&location=robotics&inStock=true",
+          "ms": 4.22649999999976,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001093",
+          "ms": 4.843199999999342,
+          "status": 200
+        },
+        {
+          "url": "/parts/2093/availability",
+          "ms": 4.852499999999964,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01097",
+          "ms": 5.223399999999856,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0124&limit=10&location=robotics&inStock=true",
+          "ms": 5.216000000000349,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001097",
+          "ms": 5.208999999999833,
+          "status": 200
+        },
+        {
+          "url": "/parts/2097",
+          "ms": 5.207800000000134,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01101",
+          "ms": 5.207699999999932,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0125&limit=10&location=robotics&inStock=true",
+          "ms": 5.204499999999825,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001101",
+          "ms": 5.14639999999963,
+          "status": 200
+        },
+        {
+          "url": "/parts/2101/availability",
+          "ms": 5.146200000000135,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01105",
+          "ms": 4.3846999999996115,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0126&limit=10&location=robotics&inStock=true",
+          "ms": 4.386600000000726,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001105",
+          "ms": 4.3419999999996435,
+          "status": 200
+        },
+        {
+          "url": "/parts/2105",
+          "ms": 4.363100000000486,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01109",
+          "ms": 4.3858000000000175,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0127&limit=10&location=robotics&inStock=true",
+          "ms": 4.388199999999415,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001109",
+          "ms": 4.423999999999978,
+          "status": 200
+        },
+        {
+          "url": "/parts/2109/availability",
+          "ms": 4.429500000000189,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01113",
+          "ms": 4.097099999999955,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0128&limit=10&location=robotics&inStock=true",
+          "ms": 4.149500000000444,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001113",
+          "ms": 4.139200000000528,
+          "status": 200
+        },
+        {
+          "url": "/parts/2113",
+          "ms": 4.128899999999703,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01117",
+          "ms": 4.1270000000004075,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0129&limit=10&location=robotics&inStock=true",
+          "ms": 4.123999999999796,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001117",
+          "ms": 4.137200000000121,
+          "status": 200
+        },
+        {
+          "url": "/parts/2117/availability",
+          "ms": 4.136400000000322,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01121",
+          "ms": 4.612199999999575,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0130&limit=10&location=robotics&inStock=true",
+          "ms": 4.534700000000157,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001121",
+          "ms": 4.549600000000282,
+          "status": 200
+        },
+        {
+          "url": "/parts/2121",
+          "ms": 4.550799999999981,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01125",
+          "ms": 4.551900000000387,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0131&limit=10&location=robotics&inStock=true",
+          "ms": 4.552700000000186,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001125",
+          "ms": 2.6122999999997774,
+          "status": 200
+        },
+        {
+          "url": "/parts/2125/availability",
+          "ms": 2.6036999999996624,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01129",
+          "ms": 5.085000000000036,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0132&limit=10&location=robotics&inStock=true",
+          "ms": 5.089599999999336,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001129",
+          "ms": 5.084200000000237,
+          "status": 200
+        },
+        {
+          "url": "/parts/2129",
+          "ms": 5.086299999999937,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01133",
+          "ms": 5.0856000000003405,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0133&limit=10&location=robotics&inStock=true",
+          "ms": 5.085599999999431,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001133",
+          "ms": 5.085200000000441,
+          "status": 200
+        },
+        {
+          "url": "/parts/2133/availability",
+          "ms": 7.063900000000103,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01137",
+          "ms": 4.570700000000215,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0134&limit=10&location=robotics&inStock=true",
+          "ms": 4.548300000000381,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001137",
+          "ms": 4.561000000000604,
+          "status": 200
+        },
+        {
+          "url": "/parts/2137",
+          "ms": 4.561099999999897,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01141",
+          "ms": 6.429000000000087,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0135&limit=10&location=robotics&inStock=true",
+          "ms": 4.559699999999793,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001141",
+          "ms": 6.417099999999664,
+          "status": 200
+        },
+        {
+          "url": "/parts/2141/availability",
+          "ms": 4.440500000000611,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01145",
+          "ms": 4.567500000000109,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0136&limit=10&location=robotics&inStock=true",
+          "ms": 4.577900000000227,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001145",
+          "ms": 4.57720000000063,
+          "status": 200
+        },
+        {
+          "url": "/parts/2145",
+          "ms": 4.572000000000116,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01149",
+          "ms": 4.5765999999994165,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0137&limit=10&location=robotics&inStock=true",
+          "ms": 4.453199999999924,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001149",
+          "ms": 4.454200000000128,
+          "status": 200
+        },
+        {
+          "url": "/parts/2149/availability",
+          "ms": 4.453199999999924,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01153",
+          "ms": 3.5009000000000015,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0138&limit=10&location=robotics&inStock=true",
+          "ms": 3.508600000000115,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001153",
+          "ms": 3.5084999999999127,
+          "status": 200
+        },
+        {
+          "url": "/parts/2153",
+          "ms": 3.509700000000521,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01157",
+          "ms": 4.326100000000224,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0139&limit=10&location=robotics&inStock=true",
+          "ms": 2.592999999999847,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001157",
+          "ms": 2.5906000000004497,
+          "status": 200
+        },
+        {
+          "url": "/parts/2157/availability",
+          "ms": 2.5888000000004467,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01161",
+          "ms": 3.136800000000221,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0140&limit=10&location=robotics&inStock=true",
+          "ms": 3.147100000000137,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001161",
+          "ms": 3.1476000000002387,
+          "status": 200
+        },
+        {
+          "url": "/parts/2161",
+          "ms": 3.1477999999997337,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01165",
+          "ms": 6.17069999999967,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0141&limit=10&location=robotics&inStock=true",
+          "ms": 2.338600000000042,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001165",
+          "ms": 2.338900000000649,
+          "status": 200
+        },
+        {
+          "url": "/parts/2165/availability",
+          "ms": 6.127300000000105,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01169",
+          "ms": 6.201500000000124,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0142&limit=10&location=robotics&inStock=true",
+          "ms": 6.1822000000001935,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001169",
+          "ms": 6.164800000000469,
+          "status": 200
+        },
+        {
+          "url": "/parts/2169",
+          "ms": 6.178899999999885,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01173",
+          "ms": 6.164600000000064,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0143&limit=10&location=robotics&inStock=true",
+          "ms": 7.488600000000588,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001173",
+          "ms": 3.699200000000019,
+          "status": 200
+        },
+        {
+          "url": "/parts/2173/availability",
+          "ms": 3.677599999999984,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01177",
+          "ms": 3.8220000000001164,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0144&limit=10&location=robotics&inStock=true",
+          "ms": 3.8000999999994747,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001177",
+          "ms": 3.8126000000002023,
+          "status": 200
+        },
+        {
+          "url": "/parts/2177",
+          "ms": 3.8123999999997977,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01181",
+          "ms": 3.8125,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0145&limit=10&location=robotics&inStock=true",
+          "ms": 2.483900000000176,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001181",
+          "ms": 3.6997999999994136,
+          "status": 200
+        },
+        {
+          "url": "/parts/2181/availability",
+          "ms": 3.69170000000031,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01185",
+          "ms": 2.828700000000026,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0146&limit=10&location=robotics&inStock=true",
+          "ms": 2.8308999999999287,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001185",
+          "ms": 2.833400000000438,
+          "status": 200
+        },
+        {
+          "url": "/parts/2185",
+          "ms": 2.8337000000001353,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01189",
+          "ms": 2.835399999999936,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0147&limit=10&location=robotics&inStock=true",
+          "ms": 2.832300000000032,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001189",
+          "ms": 3.4099999999998545,
+          "status": 200
+        },
+        {
+          "url": "/parts/2189/availability",
+          "ms": 3.4148999999997613,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01193",
+          "ms": 4.653800000000047,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0148&limit=10&location=robotics&inStock=true",
+          "ms": 4.66190000000006,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001193",
+          "ms": 4.664900000000671,
+          "status": 200
+        },
+        {
+          "url": "/parts/2193",
+          "ms": 4.658699999999953,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01197",
+          "ms": 4.656200000000354,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0149&limit=10&location=robotics&inStock=true",
+          "ms": 4.658699999999953,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001197",
+          "ms": 4.544300000000476,
+          "status": 200
+        },
+        {
+          "url": "/parts/2197/availability",
+          "ms": 4.547299999999268,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01201",
+          "ms": 3.9002000000000407,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0150&limit=10&location=robotics&inStock=true",
+          "ms": 3.8770000000004075,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001201",
+          "ms": 3.8888999999999214,
+          "status": 200
+        },
+        {
+          "url": "/parts/2201",
+          "ms": 3.8895000000002256,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01205",
+          "ms": 3.88799999999992,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0151&limit=10&location=robotics&inStock=true",
+          "ms": 3.8878999999997177,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001205",
+          "ms": 2.2039000000004307,
+          "status": 200
+        },
+        {
+          "url": "/parts/2205/availability",
+          "ms": 4.729699999999866,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01209",
+          "ms": 4.485200000000077,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0152&limit=10&location=robotics&inStock=true",
+          "ms": 4.488800000000083,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001209",
+          "ms": 4.485099999999875,
+          "status": 200
+        },
+        {
+          "url": "/parts/2209",
+          "ms": 4.481399999999667,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01213",
+          "ms": 4.486599999999271,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0153&limit=10&location=robotics&inStock=true",
+          "ms": 4.483799999999974,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001213",
+          "ms": 5.536300000000665,
+          "status": 200
+        },
+        {
+          "url": "/parts/2213/availability",
+          "ms": 3.0059999999994034,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01217",
+          "ms": 2.988299999999981,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0154&limit=10&location=robotics&inStock=true",
+          "ms": 2.950800000000527,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001217",
+          "ms": 2.983100000000377,
+          "status": 200
+        },
+        {
+          "url": "/parts/2217",
+          "ms": 2.985099999999875,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01221",
+          "ms": 2.9857999999994718,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0155&limit=10&location=robotics&inStock=true",
+          "ms": 5.1054000000003725,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001221",
+          "ms": 4.0671000000002095,
+          "status": 200
+        },
+        {
+          "url": "/parts/2221/availability",
+          "ms": 4.065900000000511,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01225",
+          "ms": 5.810899999999492,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0156&limit=10&location=robotics&inStock=true",
+          "ms": 7.027900000000045,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001225",
+          "ms": 5.811200000000099,
+          "status": 200
+        },
+        {
+          "url": "/parts/2225",
+          "ms": 7.009900000000016,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01229",
+          "ms": 7.01720000000023,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0157&limit=10&location=robotics&inStock=true",
+          "ms": 4.895300000000134,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001229",
+          "ms": 4.884900000000016,
+          "status": 200
+        },
+        {
+          "url": "/parts/2229/availability",
+          "ms": 4.883600000000115,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01233",
+          "ms": 4.375400000000809,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0158&limit=10&location=robotics&inStock=true",
+          "ms": 4.35989999999947,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001233",
+          "ms": 3.1575000000002547,
+          "status": 200
+        },
+        {
+          "url": "/parts/2233",
+          "ms": 3.1500000000005457,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-01237",
+          "ms": 3.4302000000006956,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=SN-0159&limit=10&location=robotics&inStock=true",
+          "ms": 3.148300000000745,
+          "status": 200
+        },
+        {
+          "url": "/parts/search?q=photodetector%2001237",
+          "ms": 3.1450999999997293,
+          "status": 200
+        },
+        {
+          "url": "/parts/2237/availability",
+          "ms": 3.61200000000008,
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+
+> parts-search@1.0.0 benchmark
+> node --env-file-if-exists=.env dist/scripts/benchmark.js docs/results/benchmark.json
+
+┌─────────┬────────────┬──────────────┬────────────────────┬────────────────────┬──────────┐
+│ (index) │ mode       │ requestCount │ medianMs           │ p95Ms              │ failures │
+├─────────┼────────────┼──────────────┼────────────────────┼────────────────────┼──────────┤
+│ 0       │ 'uncached' │ 240          │ 10.706499999999778 │ 26.052599999999984 │ 0        │
+│ 1       │ 'cold'     │ 240          │ 31.729350000000068 │ 56.88520000000062  │ 0        │
+│ 2       │ 'warm'     │ 240          │ 4.23949999999968   │ 6.164600000000064  │ 0        │
+└─────────┴────────────┴──────────────┴────────────────────┴────────────────────┴──────────┘
+All measured responses match uncached responses. Raw output in docs/results/benchmark.json

@@ -1,0 +1,37 @@
+
+> parts-search@1.0.0 test
+> npm run test:unit && npm run test:integration
+
+
+> parts-search@1.0.0 test:unit
+> node --env-file-if-exists=.env --test dist/test/unit.test.js
+
+✔ pure SKU fixture preserves zeroes, dots and hyphens (1.6384ms)
+✔ cursor includes the keyset tuple and rejects misbound queries and revisions (2.3565ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 225.7476
+
+> parts-search@1.0.0 test:integration
+> node --env-file-if-exists=.env --test dist/test/integration.test.js
+
+▶ PostgreSQL and Redis integration
+  ✔ hand-ranked exact, prefix, punctuation, FTS, location and ID ties (298.6706ms)
+  ✔ keyset pages and cursor misuse, stock revision and catalogue restart (110.3664ms)
+  ✔ concurrent updates, guarded balances and idempotent operation UUIDs (193.5642ms)
+  ✔ late fill writes old snapshot key and cannot repopulate the current revision (105.0139ms)
+  ✔ Redis blackhole and disconnect fall back, reconnect serves current revision (569.0728ms)
+✔ PostgreSQL and Redis integration (4239.9017ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5055.0389

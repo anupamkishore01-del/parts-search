@@ -1,0 +1,12 @@
+Limit  (cost=609.18..609.18 rows=2 width=66) (actual time=4.762..4.766 rows=1 loops=1)
+  Buffers: shared hit=429
+  ->  Sort  (cost=609.18..609.18 rows=2 width=66) (actual time=4.760..4.761 rows=1 loops=1)
+        Sort Key: (CASE WHEN (p.sku_normalized = 'sn-01001'::text) THEN 2 WHEN (p.sku_normalized ~~ 'sn-01001%'::text) THEN 1 ELSE 0 END) DESC, (CASE WHEN (p.sku_normalized ~~ 'sn-01001%'::text) THEN 0 ELSE (round((ts_rank_cd(p.search_vector, '''sn'' & ''-01001'''::tsquery, 32) * '1000000'::double precision)))::integer END) DESC, p.id
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=429
+        ->  Seq Scan on parts p  (cost=0.00..609.17 rows=2 width=66) (actual time=0.451..4.743 rows=1 loops=1)
+              Filter: ((sku_normalized ~~ 'sn-01001%'::text) OR (search_vector @@ '''sn'' & ''-01001'''::tsquery))
+              Rows Removed by Filter: 12008
+              Buffers: shared hit=429
+Planning Time: 0.445 ms
+Execution Time: 4.809 ms

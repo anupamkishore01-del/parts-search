@@ -1,0 +1,45 @@
+
+> parts-search@1.0.0 plans
+> node --env-file-if-exists=.env dist/scripts/plans.js docs/results/plans
+
+{"input":{"q":"sn-01001","limit":25,"inStock":false},"count":12009,"version":"17.12"}
+docs\results\plans\before.txt
+Limit  (cost=609.18..609.18 rows=2 width=66) (actual time=4.762..4.766 rows=1 loops=1)
+  Buffers: shared hit=429
+  ->  Sort  (cost=609.18..609.18 rows=2 width=66) (actual time=4.760..4.761 rows=1 loops=1)
+        Sort Key: (CASE WHEN (p.sku_normalized = 'sn-01001'::text) THEN 2 WHEN (p.sku_normalized ~~ 'sn-01001%'::text) THEN 1 ELSE 0 END) DESC, (CASE WHEN (p.sku_normalized ~~ 'sn-01001%'::text) THEN 0 ELSE (round((ts_rank_cd(p.search_vector, '''sn'' & ''-01001'''::tsquery, 32) * '1000000'::double precision)))::integer END) DESC, p.id
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=429
+        ->  Seq Scan on parts p  (cost=0.00..609.17 rows=2 width=66) (actual time=0.451..4.743 rows=1 loops=1)
+              Filter: ((sku_normalized ~~ 'sn-01001%'::text) OR (search_vector @@ '''sn'' & ''-01001'''::tsquery))
+              Rows Removed by Filter: 12008
+              Buffers: shared hit=429
+Planning Time: 0.445 ms
+Execution Time: 4.809 ms
+
+docs\results\plans\after.txt
+Limit  (cost=29.88..29.88 rows=2 width=66) (actual time=0.051..0.053 rows=1 loops=1)
+  Buffers: shared hit=8
+  ->  Sort  (cost=29.88..29.88 rows=2 width=66) (actual time=0.050..0.051 rows=1 loops=1)
+        Sort Key: (CASE WHEN (p.sku_normalized = 'sn-01001'::text) THEN 2 WHEN (p.sku_normalized ~~ 'sn-01001%'::text) THEN 1 ELSE 0 END) DESC, (CASE WHEN (p.sku_normalized ~~ 'sn-01001%'::text) THEN 0 ELSE (round((ts_rank_cd(p.search_vector, '''sn'' & ''-01001'''::tsquery, 32) * '1000000'::double precision)))::integer END) DESC, p.id
+        Sort Method: quicksort  Memory: 25kB
+        Buffers: shared hit=8
+        ->  Bitmap Heap Scan on parts p  (cost=25.82..29.87 rows=2 width=66) (actual time=0.040..0.041 rows=1 loops=1)
+              Recheck Cond: ((sku_normalized ~~ 'sn-01001%'::text) OR (search_vector @@ '''sn'' & ''-01001'''::tsquery))
+              Filter: ((sku_normalized ~~ 'sn-01001%'::text) OR (search_vector @@ '''sn'' & ''-01001'''::tsquery))
+              Heap Blocks: exact=1
+              Buffers: shared hit=8
+              ->  BitmapOr  (cost=25.82..25.82 rows=1 width=0) (actual time=0.024..0.024 rows=0 loops=1)
+                    Buffers: shared hit=7
+                    ->  Bitmap Index Scan on parts_sku_prefix  (cost=0.00..4.29 rows=1 width=0) (actual time=0.012..0.012 rows=1 loops=1)
+                          Index Cond: ((sku_normalized ~>=~ 'sn-01001'::text) AND (sku_normalized ~<~ 'sn-01002'::text))
+                          Buffers: shared hit=2
+                    ->  Bitmap Index Scan on parts_search_vector  (cost=0.00..21.52 rows=1 width=0) (actual time=0.011..0.011 rows=0 loops=1)
+                          Index Cond: (search_vector @@ '''sn'' & ''-01001'''::tsquery)
+                          Buffers: shared hit=5
+Planning:
+  Buffers: shared hit=1
+Planning Time: 0.307 ms
+Execution Time: 0.097 ms
+
+Rows match before and after migration 002.

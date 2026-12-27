@@ -1,0 +1,15 @@
+
+> parts-search@1.0.0 demo
+> node --env-file-if-exists=.env dist/scripts/demo.js
+
+GET /parts/search?q=JX-010&limit=3 => {"items":[{"id":1,"sku":"JX-010","name":"JX keyed connector","category":"connector","specification":"10 pin 2.54 mm"},{"id":2,"sku":"JX-010A","name":"JX keyed connector revision A","category":"connector","specification":"10 pin 2.54 mm"},{"id":9,"sku":"BH-206","name":"Bench barrel adapter","category":"connector","specification":"2.1 mm 12 V"}],"nextCursor":null}
+GET /parts/search?q=JX010 => {"items":[{"id":3,"sku":"JX010","name":"JX low-profile connector","category":"connector","specification":"10 pin 1.27 mm"}],"nextCursor":null}
+GET /parts/1 => {"id":1,"sku":"JX-010","name":"JX keyed connector","category":"connector","specification":"10 pin 2.54 mm","aliases":"polarised polarized wire socket"}
+GET /parts/1/availability => {"id":1,"stock":[{"location":"analog","lab":"Analog Lab","quantity":3},{"location":"robotics","lab":"Robotics Lab","quantity":0}]}
+GET /parts/search?q=JX-010&location=robotics&inStock=true => {"items":[{"id":2,"sku":"JX-010A","name":"JX keyed connector revision A","category":"connector","specification":"10 pin 2.54 mm"},{"id":9,"sku":"BH-206","name":"Bench barrel adapter","category":"connector","specification":"2.1 mm 12 V"}],"nextCursor":null}
+stock 88046780-6880-49e1-8f64-9b9ef41dae13 1 analog -1 => {"quantity":2,"stockRevision":"2","replayed":false}
+stock fdb7e20d-8ee2-4a9c-9eef-42f9cf2c80eb 1 robotics 1 => {"quantity":1,"stockRevision":"3","replayed":false}
+GET /parts/1/availability => {"id":1,"stock":[{"location":"analog","lab":"Analog Lab","quantity":2},{"location":"robotics","lab":"Robotics Lab","quantity":1}]}
+GET /parts/search?q=JX-010&location=robotics&inStock=true => {"items":[{"id":1,"sku":"JX-010","name":"JX keyed connector","category":"connector","specification":"10 pin 2.54 mm"},{"id":2,"sku":"JX-010A","name":"JX keyed connector revision A","category":"connector","specification":"10 pin 2.54 mm"},{"id":9,"sku":"BH-206","name":"Bench barrel adapter","category":"connector","specification":"2.1 mm 12 V"}],"nextCursor":null}
+GET /metrics => {"hit":1,"miss":6,"fallback":1,"disabled":0,"writeError":0}
+Demo passed.
